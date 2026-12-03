@@ -382,6 +382,7 @@ def send_menu_otros(phone_number_id: str, to: str):
     
 # ========= LINKS =========
 LINK_DERECHOS   = "https://youtu.be/jbuQmmPCJ2E"
+CIR_DERECHOS = "https://udistritaleduco-my.sharepoint.com/:b:/g/personal/secingindustrial_udistrital_edu_co/IQBu0G2_A9poQ7N-Flw1o0VMAS90iJQ0WJRffZvOkC8mwjk?e=stOF07"
 LINK_SECACADEMICA = "asecing@udistrital.edu.co"
 CORREO_SECING = "secing@udistrital.edu.co"
 LINK_LABS = "https://facingenieria.udistrital.edu.co/laboratorios/labing/index.php/tramites-y-servicios/paz-y-salvo"
@@ -404,6 +405,7 @@ LINK_ICFES = "https://bpms-portal.icfes.gov.co/pqrs"
 LINK_CERGRADO = "https://facingenieria.udistrital.edu.co/facultad/secretaria-academica/procesos-cronogramas/ceremonia-de-grado"
 FORM_SABERPRO = "https://forms.office.com/pages/responsepage.aspx?id=74gT1bBqY0OflNVmRKRZcNLWaHcsc_lIvTiQtTlPwYtUNTBUQjRLRDdQS0pQOE5XQVo5N0I5U09YRC4u&origin=lprLink&route=shorturl"
 FORM_GRADO = "https://forms.office.com/r/nVL5aUuDDA?origin=lprLink"
+LINK_PRACTICAS_WEB = "https://sites.google.com/view/prcticasempresariales/inicio"
 LINK_PRACTICA = "https://aulasvirtuales.udistrital.edu.co/mod/forum/discuss.php?d=62764#p119885"
 FORM_PRACTICA = "https://forms.office.com/pages/responsepage.aspx?id=74gT1bBqY0OflNVmRKRZcH0jtLlRoRZEhuhTvxVW7PFUM1lQVllJTExKVElFR0FZRTA0TDlDRTdKTS4u&origin=lprLink&route=shorturl"
 
@@ -413,6 +415,8 @@ R_DERECHOS = (
     "Ingresa al siguiente enlace para conocer el paso a paso para que solicites tus documentos "
     "sin errores desde el Sistema de Gestión Académica\n"
     f"Enlace: *{LINK_DERECHOS}*\n\n"
+    "Consulta aquí la circular de derechos pecuniarios:\n"
+    f"*{CIR_DERECHOS}*\n\n" 
     "Dentro de los derechos pecuniarios encontrarás los siguientes servicios disponibles:\n"
     "• Constancia de estudio\n"
     "• Constancia de estudio especial\n"
@@ -423,22 +427,25 @@ R_DERECHOS = (
 R_CERTNOTAS = (
     "👉 *Cómo generar tu certificado de notas paso a paso*\n\n"
     "*Paso 1:* Ingresa a SGA con tus datos personales.\n"
-    "*Paso 2:* Menú superior izquierdo → Servicios → Derechos pecuniarios → Generar recibo\n"
-    "*Paso 3:* En la lista desplegable elige *'Certificado de Notas'* y haz clic en *Aceptar*\n\n"
-    "*IMPORTANTE:* Verifica que tus datos personales estén correctos antes de generar el recibo\n\n"
-    "*Paso 4:* Luego de haber pagado en línea con PSE, podrás descargar en *'Recibos generados'* el certificado\n\n"
+    "*Paso 2:* En la barra superior, ve a *Mis trámites → Recibos Derechos Pecuniarios*.\n"
+    "*Paso 3:* En la lista desplegable *Derecho pecuniario*, elige *'CERTIFICADO DE NOTAS'* y haz clic en *Aceptar*.\n"
+    "*Paso 4:* Haz clic en *Generar*.\n\n"
+    "*IMPORTANTE:* Verifica que tus datos personales estén correctos antes de generar el recibo.\n\n"
+    "*Paso 5:* Luego de pagar en línea con PSE, podrás descargar el certificado en *'Recibos generados'*.\n\n"
     "Por último, si deseas incluir información adicional necesaria, envía el PDF del certificado al correo: "
-    "*sec-seing@udistrital.edu.co*\n"
-    "El proceso puede tardar entre 1 y 3 días hábiles."
+    "*verificacionesingenieria@udistrital.edu.co*\n"
+    "El proceso puede tardar entre *3 y 5 días hábiles*."
 )
 
 R_CERTEST_1 = (
     "*Cómo generar tu certificado de estudios normal. Paso a paso:*\n\n"
-    "*Paso 1:* Entra al portal institucional con tu *usuario*\n"
-    "*Paso 2:* En el menú izquierdo: Servicios → Derechos pecuniarios → Generar recibo\n"
-    "*Paso 3:* En el campo Derecho pecuniario, elige *'Constancias de estudio'* y haz clic en Aceptar\n"
-    "Nota: Una vez hecho esto, se generará el recibo de pago automáticamente\n"
-    "*Paso 4:* Elige pago en línea PSE → Selecciona tu banco → Completa la transacción\n"
+    "*Paso 1:* Entra al SGA con tu *usuario*.\n"
+    "*Paso 2:* En la barra superior, ve a *Mis trámites → Recibos Derechos Pecuniarios*.\n"
+    "*Paso 3:* En la lista desplegable *Derecho pecuniario*, elige *'CONSTANCIAS DE ESTUDIO'* y haz clic en *Aceptar*.\n"
+    "*Paso 4:* Verifica que tus datos sean correctos y haz clic en *Generar*.\n\n"
+    "*Nota:* Solo puedes generar 1 recibo por cada tipo de derecho pecuniario (para generar uno nuevo, debes pagar el anterior). "
+    "La constancia se emite con base en el período académico actual y las asignaturas inscritas en ese mismo período.\n\n"
+    "*Paso 5:* Elige pago en línea *PSE* → Selecciona tu banco → Completa la transacción\n"
 )
 
 R_CERTEST_2 = (
@@ -457,7 +464,9 @@ R_CERTEST_2 = (
 
 R_PRACTICA = (
     "*Práctica empresarial*\n\n"
-    "La información acerca de la práctica empresarial puedes encontrarla a continuación:\n"
+    "La información acerca de la práctica empresarial puedes encontrarla en nuestra página web:\n"
+    f"{LINK_PRACTICAS_WEB}\n\n"
+    "También puedes consultar información adicional aquí:\n"
     f"{LINK_PRACTICA}"
     "\n\nPara realizar la solicitud de la *práctica empresarial*, diligencia el siguiente formulario:\n"
     f"{FORM_PRACTICA}"
@@ -596,8 +605,8 @@ R_SABERPRO = (
     "*2.* Ingresar al aplicativo y completar la información requerida.\n"
     "*3.* Generar la referencia de pago del examen en Prisma\n\n"
     "*Fechas de inscripción:*\n"
-    "*- Pago ordinario:* Desde el 13 de abril al 15 de mayo de 2026\n"
-    "*- Pago extraordinario:* Desde el 19 de mayo al 12 de junio de 2026\n\n"
+    "*- Pago ordinario:* 12 de enero al 12 de febrero del 2027\n"
+    "*- Pago extraordinario:* 15 de febrero al 26 de febrero del 2027\n\n"
     "*Valor examen:*\n"
     "*- Ordinario:* $126.000\n"
     "*- Extraordinario:* $189.000\n\n"
@@ -619,7 +628,7 @@ R_CONTACTOS = (
     "Nos encontramos en la dirección: *Carrera 7 # 40B - 53 Piso 5*\n\n"
     "Con el siguiente horario:\n"
     "- *Medios Virtuales:* Lunes a Viernes de 10:00 a.m. - 1:00 p.m. y de 2:00 p.m. - 6:00 p.m.\n"
-    "- *Atención general:* Lunes a Viernes de 08:00 a.m. a 5:00 p.m."
+    "- *Atención general:* Lunes a Viernes de 09:00 a.m. a 5:00 p.m."
 )
 
 R_CAMBIOESTUDIOS = (
