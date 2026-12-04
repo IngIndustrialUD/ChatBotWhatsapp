@@ -190,7 +190,7 @@ def send_back_concar(phone_number_id: str, to: str):
     )
 
 def send_back_tragrado(phone_number_id: str, to: str):
-    """Botón doble: volver a Trabajo de grado O ir al Menú principal"""
+    """Botón doble: volver a Trabajo de grado O ir al Menú principal."""
     return button_message(
         phone_number_id, to,
         header=None,
