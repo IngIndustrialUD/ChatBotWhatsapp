@@ -53,7 +53,7 @@ def send_menu_informacion(phone_number_id: str, to: str):
     button_message(
         phone_number_id, to,
         header=None,
-        body_text="*Información (1/2)*\nEn esta sección encontrarás:\n\n*• Consejo de Carrera:* Trabajo de grado, homologaciones, actas de consejo.\n\n*• Cancelar/aplazar semestre*\n\n*• Adiciones y cancelaciones*\n\nSeleccione una opción:",
+        body_text="*Información (1/2)*\nEn esta sección encontrarás::\n\n*• Consejo de Carrera:* Trabajo de grado, homologaciones, actas de consejo.\n\n*• Cancelar/aplazar semestre*\n\n*• Adiciones y cancelaciones*\n\nSeleccione una opción:",
         buttons=[
             {"type": "reply", "reply": {"id": "menu_concar", "title": "Consejo de Carrera"}},
             {"type": "reply", "reply": {"id": "op_cancelars", "title":  "Canc./apla. semestre"}},
