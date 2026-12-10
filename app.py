@@ -421,7 +421,7 @@ R_DERECHOS = (
 )
 
 R_CERTNOTAS = (
-    "👉 *Cómo generar tu certificado de notas paso a paso*\n\n"
+    "👉 *Cómo generar tu certificado de notas paso a paso.*\n\n"
     "*Paso 1:* Ingresa a SGA con tus datos personales.\n"
     "*Paso 2:* Menú superior izquierdo → Servicios → Derechos pecuniarios → Generar recibo\n"
     "*Paso 3:* En la lista desplegable elige *'Certificado de Notas'* y haz clic en *Aceptar*\n\n"
