@@ -137,7 +137,7 @@ def qr_link(data: str, size: str = "512x512") -> str:
 BIENVENIDA = (
     "*Chat Institucional*\n"
     "*Proyecto Curricular de Ingeniería Industrial*\n"
-    "*Universidad Distrital Francisco José de Caldas*"
+    "*Universidad Distrital Francisco José de Caldas.*"
 )
 
 def send_welcome(phone_number_id: str, to: str):
