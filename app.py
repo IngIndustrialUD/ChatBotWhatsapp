@@ -449,17 +449,18 @@ R_CERTEST_1 = (
 )
 
 R_CERTEST_2 = (
+
     "*Certificado de estudios especial. Paso a paso:*\n\n"
-    "*Paso 1:* Primero genera y paga el recibo como en el proceso de Certificado de estudios normal.\n"
-    "*Paso 2:* Envía un correo a: *secingindustrial@udistrital.edu.co* incluyendo:\n"
+    "*Paso 1:* En el SGA (estudiantes.portaloas.udistrital.edu.co/appserv/), ve a *Mis trámites → Recibos Derechos Pecuniarios*, elige *'CONSTANCIA DE ESTUDIO ESPECIAL'* y haz clic en *Aceptar*.\n"
+    "*Paso 2:* Verifica tus datos, escribe en *'Describa el tipo de constancia de estudio requerida'* (máx. 200 caracteres) lo que necesitas y haz clic en *Generar*.\n"
+    "*Paso 3:* Realiza el pago del recibo generado.\n"
+    "*Paso 4:* Se envía a tu correo en *3 a 5 días hábiles*. Solo si no te responden en ese plazo, escribe a *secingindustrial@udistrital.edu.co* adjuntando la solicitud y el soporte de pago e incluyendo:\n"
     "• Nombre completo\n"
     "• Código estudiantil\n"
     "• Tipo y número de documento\n"
     "• Ciudad de expedición\n"
     "• Número de contacto\n\n"
-    "Nota: Especifica el tipo de *certificado*\n\n"
-    "*Paso 3:* La constancia será enviada al correo del solicitante dentro de los "
-    "*tres días hábiles siguientes*."
+    "*Plazo de pago:* 90 días calendario posteriores a la solicitud o hasta el 15 de diciembre." 
 )
 
 R_PRACTICA = (
