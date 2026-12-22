@@ -795,10 +795,10 @@ def process_webhook(data):
         from_wa = msg.get("from")
 
         if not from_wa:
-        print("Evento recibido sin número de remitente.")
-        print("Tipo de mensaje:", msg.get("type"))
-        print("Campos disponibles:", list(msg.keys()))
-        return
+            print("Evento recibido sin número de remitente.")
+            print("Tipo de mensaje:", msg.get("type"))
+            print("Campos disponibles:", list(msg.keys()))
+            return
 
         print("MENSAJE RECIBIDO DE:", from_wa)
         print("TIPO DE MENSAJE:", msg.get("type"))
