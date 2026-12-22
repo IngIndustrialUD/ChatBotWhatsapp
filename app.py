@@ -301,7 +301,7 @@ def send_menu_informacion(phone_number_id: str, to: str):
         sections=sections,
         header_text="📚 Menú de Información",
         footer_text="Universidad Distrital"
-    )
+    ) 
 
 # ========= SUBMENÚ CONSEJO DE CARRERA ==========
 def send_menu_concar(phone_number_id: str, to: str):
