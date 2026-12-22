@@ -553,9 +553,9 @@ R_formriud = (
 
 R_ADCAN = (
     "*Adiciones y cancelaciones*\n\n"
-    "El proceso de adiciones y cancelaciones estará habilitado hasta el *31 de julio de 2026.*\n\n"
+    "El proceso de adiciones y cancelaciones estará habilitado hasta el *29 de enero del 2027.*\n\n"
     "Por medio del Sistema de Gestión Académica (SGA) los estudiantes podrán *adicionar* y "
-    "*cancelar* asignaturas en el horario mencionado anteriormente\n\n"
+    "*cancelar* asignaturas en el plazo mencionado anteriormente\n\n"
     "En el caso de cancelar una materia en período extemporáneo, se debe:\n"
     f"*Enviar* solicitud a consejo de facultad por medio del correo:\n {CORREO_SECING}\n"
     "Adjuntando información personal y la razón por la cual desea cancelar."
